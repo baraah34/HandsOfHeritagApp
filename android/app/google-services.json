@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "376906564805",
+    "project_id": "craft-78f62",
+    "storage_bucket": "craft-78f62.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:376906564805:android:b63eecdc9e502a9b1b9cac",
+        "android_client_info": {
+          "package_name": "com.example.project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArS3Ayy10kkUXJ1nFJbRClkGER9W2Y010"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

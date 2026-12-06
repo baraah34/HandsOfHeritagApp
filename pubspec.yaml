@@ -1,0 +1,146 @@
+name: project
+description: A new Flutter project.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.2 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  webview_flutter: ^4.0.0 # Add this line
+
+  firebase_database: ^10.1.1
+  firebase_auth: ^4.0.0
+  firebase_core: ^2.10.0
+  google_maps_flutter: ^2.1.1
+  dio: ^4.0.0
+  cupertino_icons: ^1.0.2
+  flutter_animated_button: ^2.0.3
+  font_awesome_flutter: ^10.1.0
+  url_launcher: ^6.1.5
+  curved_navigation_bar: ^1.0.6
+  carousel_slider: ^4.0.0
+  video_player: ^2.5.0
+  youtube_player_flutter: ^8.0.0
+  geocoding: ^3.0.0
+  flutter_typeahead: ^3.1.0
+  google_maps_webservice: ^0.0.20-nullsafety.5
+  firebase_storage: ^11.2.0
+  cloud_firestore: ^4.14.0
+
+  cached_network_image: ^3.0.0
+  image_picker: ^0.8.6+4
+  flutter_svg: ^1.0.0
+  table_calendar: ^3.0.0 # Add this line
+
+
+
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  assets:
+    - assets/muscat.jpg
+    - assets/forget.jpg
+    - assets/background.jpg
+    - assets/pottery.jpg
+    - assets/r1.png
+    - assets/al_batinah.jpg
+    - assets/al_dakhiliyah.jpg
+    - assets/al_sharqiyah.jpg
+    - assets/Al-dhahirah.jpg
+    - assets/aldakhiliyah/1.jpg
+    - assets/aldakhiliyah/2.jpg
+    - assets/aldakhiliyah/3.jpg
+    - assets/aldakhiliyah/ald.mp4
+    - assets/alsharqiyah/1.jpg
+    - assets/alsharqiyah/2.jpg
+    - assets/alsharqiyah/3.png
+    - assets/albatinah/1.jpeg
+    - assets/albatinah/2.jpeg
+    - assets/albatinah/3.jpg
+    - assets/location/alhamra.jpg
+    - assets/location/alrustaq.jpg
+    - assets/location/bahla.jpg
+    - assets/location/bidiyah.jpg
+    - assets/location/ibra.jpg
+    - assets/location/Jabelakhdar.jpg
+    - assets/location/nizwa.jpg
+    - assets/location/Raisut.jpg
+    - assets/location/salalah.jpg
+    - assets/location/suhar.jpg
+    - assets/location/sur.jpg
+    - assets/location/taqah.jpg
+    - assets/dofar.jpg
+    - assets/dofar/1.jpg
+    - assets/dofar/2.png
+    - assets/dofar/3.jpg
+    - assets/m.jpg
+    - assets/shoplogo/1.png
+    - assets/shoplogo/2.png
+    - assets/shoplogo/3.png
+    - assets/shoplogo/4.png
+    - assets/shoplogo/5.png
+    - assets/shoplogo/6.png
+    - assets/shoplogo/7.png
+    - assets/shoplogo/8.png
+    - assets/shoplogo/9.png
+    - assets/products/pottery1.jpg
+    - assets/products/pottery2.jpg
+    - assets/products/pottery3.png
+    - assets/products/pottery4.png
+    - assets/products/pottery5.png
+    - assets/products/pottery6.png
+    - assets/products/pottery7.png
+    - assets/products/pottery8.png
+    - assets/products/pottery9.png
+    - assets/products/palm1.png
+    - assets/products/palm2.png
+    - assets/products/palm3.png
+    - assets/products/palm4.png
+    - assets/products/palm5.png
+    - assets/products/palm6.png
+    - assets/products/palm7.png
+    - assets/products/palm8.png
+    - assets/products/palm9.png
+    - assets/products/j1.png
+    - assets/products/j2.png
+    - assets/products/j3.png
+    - assets/products/j4.png
+    - assets/products/j5.png
+    - assets/products/j6.png
+    - assets/products/j7.png
+    - assets/products/j8.png
+    - assets/products/j9.png
+    - assets/workshop.png
+    - assets/workshop1.png
+    - assets/workshop2.png
+    - assets/workshop4.png
+    - assets/workshop5.jpg
+    - assets/workshop6.jpeg
+    - assets/d_craft.mp4
+    - assets/workshop.svg
+
+
+
+  uses-material-design: true
+
+  fonts:
+    - family: Schyler
+      fonts:
+        - asset: assets/fonts/PlayfairDisplay-Regular.ttf
+        - asset: assets/fonts/raleway.light.ttf
+        - asset: assets/fonts/Gupter-Regular.ttf
+          style: italic
+    - family: Gupter-Regular
+      fonts:
+        - asset: assets/fonts/raleway.light.ttf
