@@ -1,16 +1,38 @@
-# project
+# Hands of Heritage App
 
-A new Flutter project.
+## Overview
+
+Hands of Heritage is a graduation project focused on preserving and promoting traditional heritage and handicrafts through a mobile application.
+
+## Project Objectives
+
+- Promote traditional Omani heritage.
+- Support local artisans and handicrafts.
+- Connect traditional craftsmanship with modern technology.
+- Provide a user-friendly mobile experience.
+
+## Technologies Used
+
+- Flutter
+- Dart
+- Firebase
+- Android Studio
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+1. Clone the repository.
+2. Install Flutter dependencies using `flutter pub get`.
+3. Configure Firebase for your environment.
+4. Run the application using `flutter run`.
 
-A few resources to get you started if this is your first Flutter project:
+## Firebase Configuration
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Firebase configuration and sensitive API credentials must be configured locally before running the application.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Project Type
+
+Bachelor's Degree Graduation Project – Software Engineering.
+
+## GitHub Repository
+
+https://github.com/baraah34/HandsOfHeritagApp
